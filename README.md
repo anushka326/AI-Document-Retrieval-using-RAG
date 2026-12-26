@@ -123,3 +123,13 @@ Training files:
   - `ANSWER_PROVIDER=local`
   - `LOCAL_ANSWER_URL=http://127.0.0.1:11434/api/generate`
   - `LOCAL_ANSWER_MODEL=llama3.1:8b`
+
+---
+
+## Project attribution
+
+[![Maintainer](https://img.shields.io/badge/Maintainer-Anushka%20Pise-blue)](https://github.com/anushka326)
+
+Related [Texta research paper](https://github.com/anushka326/aeroslot-scheduler/blob/main/EDI%20Research%20Paper%20Texta.docx) authors: Sheela Chinchmalatpure, Onkar Bansode, Prachi Dudhankar, Pratiksha Dharane, Anushka Pise, and Shweta Yede. Research credits are distinct from the repository maintainer designation.
+
+Canonical repository: [anushka326/AI-Document-Retrieval-using-RAG](https://github.com/anushka326/AI-Document-Retrieval-using-RAG). See [copyright and attribution](COPYRIGHT.md) for ownership scope and contributor credits.
